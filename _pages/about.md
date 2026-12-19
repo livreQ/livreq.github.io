@@ -48,10 +48,10 @@ This perspective drives my broad interests in meta-learning, continual learning,
 ## News
 <div style="display:flex; flex-direction:row; flex-wrap:wrap; gap:32px; align-items:flex-start;">
   <div align='left' markdown="1" style="flex:1 1 420px; min-width:0;">
+  - [12/26] Three papers have been accepted to ICLR 2027. Congrats to Doudou, Wenwen, Yilin and Yaohong!
   - [09/26] Two papers have been accepted to NeurIPS 2026. Congrats to Doudou for his first top ML conference paper!
   - [08/26] Invited to serve as an Area Chair for ICLR 2027 main track.
   - [08/26] Happy to be the main organizer of the ELLIS Summer School [AI4Research 2026](https://www.ellisinstitute.fi/ellis-summer-school-2026), now taking place at Aalto University.
-  - [05/26] I gave a talk at the University of Manchester. Thanks for the invitation!
   </div>
   <div align='right' style="flex:0 0 300px;">
    <!-- 访问地图: 原来的 ClustrMaps 已停止服务 (clustrmaps.com 解析到 127.0.0.1), 旧 widget ID 在继任服务上已被分配给别人,
