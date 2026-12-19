@@ -13,6 +13,17 @@ Selected publications are <span style="text-decoration: underline">underlined.</
 
 <sup>*</sup> First author &nbsp;&nbsp; <sup>†</sup> Co-first author &nbsp;&nbsp; <sup>✉</sup> Corresponding author
 
+<!-- 最新发表 (按时间倒序)。下面按主题分的列表里有同样的条目:
+     加新论文时两处都要改, 否则这里会漏。只放最近两年的, 更早的看主题分区。 -->
+* Recent
+
+    - Doudou Zhang, Wenwen Hou, Yilin Chen, **Qi Chen**<sup>✉</sup>. Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation. ICLR 2027.
+    - Wenwen Hou, Gezheng Xu, Doudou Zhang, Changjian Shui, **Qi Chen**<sup>✉</sup>. RL Does Not Always Forget Less: Understanding Learning and Retention in LLM Post-Training. ICLR 2027.
+    - Yaohong Yang, Gauri Pradhan, **Qi Chen**, Samuel Kaski, Antti Honkela. Shift-Aware Score Transport for Privacy Auditing Without Retraining. ICLR 2027.
+    - <span style="text-decoration: underline"> **Qi Chen**<sup>*</sup><sup>✉</sup>, Fabio Ramos, Alan Aspuru-Guzik, Florian Shkurti<sup>✉</sup>. [[Informing Acquisition Functions via Foundation Models for Molecular Discovery.](https://arxiv.org/abs/2512.13935)] NeurIPS 2026. [[Code](https://github.com/livreQ/LLMAT)]</span>
+    - <span style="text-decoration: underline"> Doudou Zhang, **Qi Chen**<sup>✉</sup>. Constrained Look-ahead Guidance for Interference-Aware Flow Editing. NeurIPS 2026. </span>
+    - <span style="text-decoration: underline"> Gezheng Xu, **Qi Chen**, Qiuhao Zeng, Charles Ling, Boyu Wang. Discretized Density-Guided Source-Free Adaptation for Continuous Targets. ICML 2026.<font color=red>(Spotlight, 2.2% of submissions) </font> </span>
+
 * Under Submission
 
     - Yifu Luo, Chuang Ma, Zeyu Chen, Enkelejda Kasneci, **Qi Chen**, Gjergji Kasneci. Every Token Needs Its Own Teacher: Multi-Teacher Adaptive On-Policy Self-Distillation. 
@@ -22,6 +33,8 @@ Selected publications are <span style="text-decoration: underline">underlined.</
 ---
 * Thesis (Excellent, placed on Honor List)
     - **Qi Chen**. [["Theoretical framework for prior knowledge transfer in deep learning", 2024.](https://corpus.ulaval.ca/server/api/core/bitstreams/701625ab-10af-4c2e-a306-cf4e280f7840/content)][[slides](http://livreq.github.io/images/profile/PhD_Thesis_defense.pdf)]
+
+Full list by topic:
 
 * Meta Learning, Continual Learning
     - Wenwen Hou, Gezheng Xu, Doudou Zhang, Changjian Shui, **Qi Chen**<sup>✉</sup>. RL Does Not Always Forget Less: Understanding Learning and Retention in LLM Post-Training. ICLR 2027.
