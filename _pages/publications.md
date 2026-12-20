@@ -26,6 +26,7 @@ Selected publications are <span style="text-decoration: underline">underlined.</
 
 * Under Submission
 
+    - Zijun Cui, Weiguo Pian, Kai Wang, Saksham Singh Kushwaha, Sayan Nag, **Qi Chen**, Kuldeep Kulkarni, Yapeng Tian. GRAVITY: Physically Grounded Audio-Visual Object Removal.
     - Yifu Luo, Chuang Ma, Zeyu Chen, Enkelejda Kasneci, **Qi Chen**, Gjergji Kasneci. Every Token Needs Its Own Teacher: Multi-Teacher Adaptive On-Policy Self-Distillation. 
     - Xing Shen, Yifan Qin, Gezheng Xu, **Qi Chen**, Changjian Shui. Position: Dataset Misuse Risk Evaluation Requires Operationalizing the Burden of Proof.
     
