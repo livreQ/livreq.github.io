@@ -55,6 +55,8 @@ Full list by topic:
 * Trustworthy and Adaptive Foundation Models
     - Wenwen Hou, Gezheng Xu, Doudou Zhang, Changjian Shui, **Qi Chen**<sup>✉</sup>. RL Does Not Always Forget Less: Understanding Learning and Retention in LLM Post-Training. ICLR 2027.
     - Yaohong Yang, Gauri Pradhan, **Qi Chen**, Samuel Kaski, Antti Honkela. Shift-Aware Score Transport for Privacy Auditing Without Retraining. ICLR 2027.
+
+* Fairness, Accountability and Transparency
     - <span style="text-decoration: underline">Gezheng Xu, **Qi Chen**, Charles Ling, Boyu Wang, Changjian Shui. Intersectional Unfairness Discovery. ICML 2024. </span>
     - <span style="text-decoration: underline">Changjian Shui<sup>†</sup>, Gezheng Xu<sup>†</sup>, **Qi Chen**, Jiaqi Li, Charles X. Ling, Tal Arbel, Boyu Wang, and Christian Gagné. On learning fairness and accuracy on multiple subgroups. NeurIPS 2022.[[Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/dc96134e169de5aea1ba1fc34dfb8419-Paper-Conference.pdf)]</span>
     - Changjian Shui, **Qi Chen**, Jiaqi Li, Boyu Wang, and Christian Gagné. Fair Representation Learning through Implicit Path Alignment. ICML 2022. [[Paper](https://arxiv.org/pdf/2205.13316.pdf)]
