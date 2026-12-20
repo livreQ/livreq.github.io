@@ -17,11 +17,11 @@ Selected publications are <span style="text-decoration: underline">underlined.</
      加新论文时两处都要改, 否则这里会漏。只放最近两年的, 更早的看主题分区。 -->
 * Recent
 
-    - Doudou Zhang, Wenwen Hou, Yilin Chen, **Qi Chen**<sup>✉</sup>. Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation. ICLR 2027.
+    - <span style="text-decoration: underline"> Doudou Zhang, Wenwen Hou, Yilin Chen, **Qi Chen**<sup>✉</sup>. Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation. ICLR 2027. </span>
     - Wenwen Hou, Gezheng Xu, Doudou Zhang, Changjian Shui, **Qi Chen**<sup>✉</sup>. RL Does Not Always Forget Less: Understanding Learning and Retention in LLM Post-Training. ICLR 2027.
     - Yaohong Yang, Gauri Pradhan, **Qi Chen**, Samuel Kaski, Antti Honkela. Shift-Aware Score Transport for Privacy Auditing Without Retraining. ICLR 2027.
     - <span style="text-decoration: underline"> **Qi Chen**<sup>*</sup><sup>✉</sup>, Fabio Ramos, Alan Aspuru-Guzik, Florian Shkurti<sup>✉</sup>. [[Informing Acquisition Functions via Foundation Models for Molecular Discovery.](https://arxiv.org/abs/2512.13935)] NeurIPS 2026. [[Code](https://github.com/livreQ/LLMAT)]</span>
-    - <span style="text-decoration: underline"> Doudou Zhang, **Qi Chen**<sup>✉</sup>. Constrained Look-ahead Guidance for Interference-Aware Flow Editing. NeurIPS 2026. </span>
+    - Doudou Zhang, **Qi Chen**<sup>✉</sup>. Constrained Look-ahead Guidance for Interference-Aware Flow Editing. NeurIPS 2026.
     - <span style="text-decoration: underline"> Gezheng Xu, **Qi Chen**, Qiuhao Zeng, Charles Ling, Boyu Wang. Discretized Density-Guided Source-Free Adaptation for Continuous Targets. ICML 2026.<font color=red>(Spotlight, 2.2% of submissions) </font> </span>
 
 * Under Submission
@@ -47,9 +47,9 @@ Full list by topic:
     - Changjian Shui, **Qi Chen**, Jun Wen, Fan Zhou, Christian Gagné, and Boyu Wang. Beyond H-divergence: Domain Adaptation Theory with Jensen-Shannon Divergence. 2020. [[paper](https://arxiv.org/pdf/2007.15567.pdf)]
 
 * Generative Models and Scientific Discovery
-    - Doudou Zhang, Wenwen Hou, Yilin Chen, **Qi Chen**<sup>✉</sup>. Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation. ICLR 2027.
+    - <span style="text-decoration: underline"> Doudou Zhang, Wenwen Hou, Yilin Chen, **Qi Chen**<sup>✉</sup>. Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation. ICLR 2027. </span>
     - <span style="text-decoration: underline"> **Qi Chen**<sup>*</sup><sup>✉</sup>, Fabio Ramos, Alan Aspuru-Guzik, Florian Shkurti<sup>✉</sup>. [[Informing Acquisition Functions via Foundation Models for Molecular Discovery.](https://arxiv.org/abs/2512.13935)] NeurIPS 2026. [[Code](https://github.com/livreQ/LLMAT)]</span>
-    - <span style="text-decoration: underline"> Doudou Zhang, **Qi Chen**<sup>✉</sup>. Constrained Look-ahead Guidance for Interference-Aware Flow Editing.  NeurIPS 2026. </span>
+    - Doudou Zhang, **Qi Chen**<sup>✉</sup>. Constrained Look-ahead Guidance for Interference-Aware Flow Editing.  NeurIPS 2026.
     - <span style="text-decoration: underline">**Qi Chen**<sup>*</sup><sup>✉</sup>, Jerry Zhu, Florian Shkurti<sup>✉</sup>. Generalization in VAE and Diffusion Models: A Unified Information-Theoretic Analysis. ICLR 2025.[[Open Review](https://openreview.net/forum?id=NGB6YNnO5o)] [[Paper](https://openreview.net/pdf?id=NGB6YNnO5o)] [[Code](https://github.com/livreQ/InfoGenAnalysis)]</span>
     - Ligong Han, Song Wen, **Qi Chen**, Zhixing Zhang, Kunpeng Song, Mengwei Ren, et al. Proxedit: Improving tuning-free real image editing with proximal guidance. WACV 2024.
 
